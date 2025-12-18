@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Detective - Learn Data Science</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>🔍 Data Detective</h1>
+            <p class="tagline">Solve mysteries with code!</p>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <p class="progress-text" id="progressText">Level 1 of 8</p>
+        </div>
+    </header>
+
+    <main class="game-container">
+        <!-- Left Panel: Instructions -->
+        <section class="left-panel">
+            <div class="level-header">
+                <h2 id="levelTitle">Level 1: The Missing Number</h2>
+                <button class="hint-btn" id="hintBtn">💡 Hint</button>
+            </div>
+            
+            <div class="story-box">
+                <h3>📖 Mission Brief</h3>
+                <p id="storyText">Welcome, Detective! Your first case has arrived...</p>
+            </div>
+
+            <div class="objective-box">
+                <h3>🎯 Your Task</h3>
+                <p id="objectiveText">Learn how to access array elements.</p>
+            </div>
+
+            <div class="data-box">
+                <h3>📊 Evidence (Data)</h3>
+                <pre id="dataDisplay"></pre>
+            </div>
+
+            <div class="hint-box hidden" id="hintBox">
+                <h3>💡 Hint</h3>
+                <p id="hintText"></p>
+            </div>
+
+            <div class="expected-box">
+                <h3>✅ Expected Result</h3>
+                <pre id="expectedResult"></pre>
+            </div>
+        </section>
+
+        <!-- Right Panel: Code Editor -->
+        <section class="right-panel">
+            <div class="editor-header">
+                <h3>✏️ Your Code</h3>
+                <div class="editor-controls">
+                    <button class="btn-secondary" id="resetBtn">↺ Reset</button>
+                    <button class="btn-primary" id="checkBtn">▶ Check Answer</button>
+                </div>
+            </div>
+
+            <div class="code-editor">
+                <textarea id="codeEditor" spellcheck="false"></textarea>
+            </div>
+
+            <div class="output-section">
+                <h3>📤 Your Output</h3>
+                <div class="output-display" id="outputDisplay">
+                    <p class="output-placeholder">Run your code to see the result...</p>
+                </div>
+            </div>
+
+            <div class="feedback-section hidden" id="feedbackSection">
+                <div class="feedback-content" id="feedbackContent"></div>
+            </div>
+
+            <div class="navigation-buttons">
+                <button class="nav-btn" id="prevBtn" disabled>← Previous</button>
+                <button class="nav-btn" id="nextBtn">Next →</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Made with ❤️ for aspiring data scientists | Learn by doing!</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
